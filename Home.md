@@ -39,15 +39,25 @@ El videojuego contará con las siguientes características:
 ## **Tácticas de trabajo**
 El proyecto se desarrollará por etapas, comenzando por las mecánicas principales y luego agregando funciones más complejas.
 El orden de desarrollo será el siguiente:
+
 -Diseño general del juego y planificación de clases.
+
 -Creación del mapa y movimiento del jugador.
+
 -Implementación del sistema de recolección de recursos.
+
 -Desarrollo del inventario y sistema de fabricación de objetos.
+
 -Programación de los enemigos y del sistema de combate.
+
 -Implementación del ciclo de día y noche.
+
 -Desarrollo de la construcción de estructuras.
+
 -Incorporación de habilidades, jefes finales y objetivo del juego.
+
 -Pruebas, corrección de errores y mejoras generales.
+
 Durante todo el desarrollo se realizarán pruebas para detectar posibles errores y mejorar la experiencia de juego.
 
 ## **Gráficos o Bocetos Ilustrativos**
