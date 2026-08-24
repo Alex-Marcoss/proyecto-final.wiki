@@ -3,7 +3,7 @@
 ## 1.1	Objetivo	
 ## 1.2	Alcance	
 ## 2. Descripción de la propuesta	
-##2.1 Tácticas de trabajo	
+## 2.1 Tácticas de trabajo	
 ## 2.2 Gráficos o bocetos ilustrativos	
 ## 2.3 Otros aspectos a tener en cuenta	
 ## 3 Aportes	
