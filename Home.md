@@ -1,13 +1,4 @@
-#Juego de supervivencia y recoleccion de recursos
-## 1. introduccion
-## 1.1	Objetivo	
-## 1.2	Alcance	
-## 2. Descripción de la propuesta	
-## 2.1 Tácticas de trabajo	
-## 2.2 Gráficos o bocetos ilustrativos	
-## 2.3 Otros aspectos a tener en cuenta	
-## 3 Aportes	
-
+# Juego de supervivencia y recoleccion de recursos
 
 ### **introduccion**
 Se propone desarrollar un videojuego 2D del género supervivencia, exploración y recolección de recursos. El jugador comenzará la partida en una isla desconocida y deberá sobrevivir la mayor cantidad de días posible mientras explora el entorno, consigue materiales, fabrica herramientas y construye estructuras que le permitan avanzar.
@@ -19,6 +10,7 @@ El desarrollo se realizará utilizando **Java** como lenguaje de programación y
 
 ### **Alcance**
 **Versión mínima:** un personaje jugable que pueda explorar una isla dividida en tres zonas, desplazarse e interactuar con el entorno mediante un sistema de colisiones, recolectar recursos, administrar su vida, hambre y energía, utilizar un inventario y una barra rápida, fabricar herramientas y estructuras básicas, combatir contra al menos un tipo de enemigo y completar un ciclo de día y noche. El objetivo final será encontrar un templo, derrotar a un jefe, obtener una gema y utilizarla para activar un mecanismo que permita escapar de la isla. El juego contará además con condiciones de victoria y derrota.
+
 **Ampliaciones:** selección de personajes, múltiples enemigos y jefes, varios templos y gemas, agricultura, sistema de habilidades, sed, sistemas climáticos avanzados, mayor variedad de recursos, herramientas y estructuras, y contenido adicional podrán incorporarse posteriormente dependiendo del tiempo disponible.
 
 ### **Descripción de la propuesta**
@@ -29,12 +21,19 @@ Además, se realizarán pruebas periódicas durante el desarrollo para corregir 
 El videojuego contará con las siguientes características:
 
 **Selección de personajes:** Antes de comenzar la partida, el jugador podrá elegir entre varios personajes, cada uno con diferentes atributos, como velocidad, cantidad de vida y daño de ataque.
+
 **Mapa:** El mundo estará dividido en tres biomas principales: un desierto, donde el calor afectará al personaje; una zona de frío extremo, donde será necesario protegerse de la hipotermia; y un bioma templado, que no tendrá efectos climáticos negativos. Algunas zonas solo podrán explorarse con el equipamiento adecuado.
+
 **Supervivencia:** El jugador deberá controlar cuatro necesidades básicas: hambre, sed, temperatura corporal y cansancio que será necesario para realizar acciones como correr o utilizar un desplazamiento rápido (dash).
+
 **Ciclo de día y noche:** El juego tendrá un sistema de día y noche que modificará el comportamiento de los enemigos y las condiciones del entorno, haciendo que algunas situaciones sean más peligrosas durante la noche.
+
 **Recolección de recursos y agricultura:** Será posible obtener distintos materiales como madera, piedra, hierro, oro, hojas, cuero, plumas y alimentos. También habrá un sistema de cultivo que permitirá sembrar y cosechar vegetales como una alternativa para conseguir comida.
+
 **Fabricación y procesamiento:** El jugador podrá construir estaciones de trabajo, como mesas de crafteo, fogatas y hornos. Los hornos necesitarán distintos tipos de combustible para poder funcionar.
+
 **Habilidades y progresión:** A medida que avance en la partida, el jugador obtendrá puntos que podrá utilizar para mejorar distintas habilidades, como aumentar la resistencia, la energía, el daño de ataque o la durabilidad de las herramientas.
+
 **Objetivo final:** En el mapa habrá tres templos antiguos distribuidos entre los distintos biomas. Cada uno estará protegido por un jefe con habilidades propias. Al derrotarlos, el jugador obtendrá una gema especial. Cuando reúna las tres gemas y reconstruya el Templo del Rayo utilizando distintos materiales, podrá activar una señal que llamará a un helicóptero de rescate, completando así el juego.
 
 ## **Tácticas de trabajo**
